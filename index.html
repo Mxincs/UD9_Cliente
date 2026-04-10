@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Guía Interactiva de Madrid</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+
+        <h1>Guía Interactiva de Madrid</h1>
+
+        <!-- Botón para obtener la ubicación del usuario -->
+        <div id="geolocalizacion-container">
+            
+            <button id="btn-ubicacion">Detectar mi ubicación</button>
+            <p id="mensaje-ubicacion"></p>
+
+        </div>
+
+
+
+        <!-- Lista de puntos de interés -->
+        <div id="poi-container">
+
+        <div class="poi" data-lat="40.4169" data-lon="-3.7035" data-video="media/sol.mp4">
+
+            <h2>Puerta del Sol</h2>
+
+            <p>El corazón de Madrid y el kilómetro cero de España, punto de encuentro por excelencia.</p>
+            <button class="btn-reproducir">▶ Reproducir guía</button>
+            
+        </div>
+
+        <div class="poi" data-lat="40.4180" data-lon="-3.7143" data-video="media/palacio_real.mp4">
+
+            <h2>Palacio Real</h2>
+
+            <p>La residencia oficial de la Familia Real española, con más de 3.000 habitaciones y una historia de siglos.</p>
+            <button class="btn-reproducir">▶ Reproducir guía</button>
+
+        </div>
+
+        <div class="poi" data-lat="40.4194" data-lon="-3.6931" data-video="media/cibeles.mp4">
+
+            <h2>Fuente de Cibeles</h2>
+
+            <p>Uno de los símbolos más representativos de Madrid, símbolo del Real Madrid y de la ciudad.</p>
+            <button class="btn-reproducir">▶ Reproducir guía</button>
+
+        </div>
+
+        </div>
+
+        <!-- Reproductor de video -->
+        <div id="reproductor-container">
+
+            <h2 id="titulo-reproductor">Selecciona un punto de interés</h2>
+
+            <video id="reproductor" controls>
+                Tu navegador no soporta la reproducción de video.
+            </video>
+
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

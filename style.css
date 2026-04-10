@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background-color: #eef7ff;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Contenedor del botón de geolocalización */
+#geolocalizacion-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#btn-ubicacion {
+    padding: 10px 20px;
+    background-color: #2974a6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#btn-ubicacion:hover {
+    background-color: #2980b9;
+}
+
+#mensaje-ubicacion {
+    margin-top: 10px;
+    color: #555;
+}
+
+/* Contenedor de los POI */
+#poi-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+/* Cada POI */
+.poi {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 16px;
+}
+
+.poi h2 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.poi p {
+    color: #555;
+}
+
+/* POI cercano al usuario */
+.poi.cercano {
+    border: 2px solid #2ecc71;
+    background-color: #eafaf1;
+}
+
+/* Botón de reproducir */
+.btn-reproducir {
+    padding: 8px 16px;
+    background-color: #639564;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-reproducir:hover {
+    background-color: rgb(65, 99, 72);
+}
+
+/* Reproductor de video */
+#reproductor-container {
+    display: none;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 16px;
+    text-align: center;
+}
+
+#reproductor-container h2 {
+    color: #2c3e50;
+}
+
+#reproductor {
+    width: 100%;
+    max-height: 400px;
+    margin-top: 10px;
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+    body {
+        margin: 20px auto;
+    }
+
+    #btn-ubicacion {
+        width: 100%;
+    }
+
+    .btn-reproducir {
+        width: 100%;
+    }
+}
